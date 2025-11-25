@@ -88,5 +88,6 @@ else
 {
 	// more code...
 }
+// <---- any normal write() on the last brace of the if would go here 
 ```
 
