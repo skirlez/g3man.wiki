@@ -14,7 +14,7 @@ If you want to remove or override it entirely, you COULD use `write_replace`... 
 
 Instead, use `write`:
 
-```js
+```php
 find_line_with('if (condition)')
 write('&& false') // if you want to remove the if
 write('&& false || my_condition') // if you want to override the if entirely with your own condition
@@ -31,7 +31,7 @@ if (condition)
 ```
 
 If you would like to add an `else` or an `else if`, you COULD do something like:
-```js
+```php
 write('
 else if (whatever) 
 {
@@ -57,7 +57,7 @@ To guarantee a safe order, you have two operations: `write_else` and `write_else
 In short, if you use them, they guarantee that the case that was demonstrated cannot happen.
 
 So instead of the patch snippet from earlier, you would do:
-```js
+```php
 write_else_if('(whatever) 
 {
 	// code...
@@ -68,7 +68,7 @@ write_else_if('(whatever)
 If two mods use `write_else`, it'll put them in the same `else` block (with respect patch priority/mod order).
 
 You would use `write_else` like:
-```js
+```php
 write_after_else('
 	// more code...
 ')
