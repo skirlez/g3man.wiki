@@ -7,7 +7,7 @@ If you try them out in gmlpweb, in most cases they will both produce the same ou
 The difference is in the *order* those operations are applied per-line: The "last" operations will only appear after all the non-"last" operations.
 
 For example, the following gmlp:
-```js
+```php
 write('1')
 write_last('2')
 write('3')
@@ -35,12 +35,13 @@ In order to predicate it on some condition for example.
 And let's say you *also* want to add a line to the end of the new block.
 
 You may try:
-```js
+```php
 find_line_with('a = 0')
 write_before('if (my_condition) {')
 find_line_with('c = 0')
-write('f = 0')
-write('}')
+write('
+f = 0
+}')
 ```
 
 The output will be as expected, if it's just your mod: All good.
@@ -55,12 +56,13 @@ if (my_condition)
 ```
 
 But if another mod, with higher priority than you, tries to do the same - predicating the block on another condition, and adding a line:
-```js
+```php
 find_line_with('a = 0')
 write_before('if (other_condition) {')
 find_line_with('c = 0')
-write('g = 0')
-write('}')
+write('
+g = 0
+}')
 ```
 
 The output will be
@@ -101,14 +103,16 @@ Mods need a way to communicate that they actually want priority to apply the oth
 and that is exactly what the "last" operations are for.
 
 If you replace the closing brace and line `write` calls with `write_last` like:
-```
-write_last('f = 0')
-write_last('}')
+```php
+write_last('
+f = 0
+}')
 ```
 Other mod:
-```
-write_last('g = 0')
-write_last('}')
+```php
+write_last('
+g = 0
+}')
 ```
 
 You will get:
