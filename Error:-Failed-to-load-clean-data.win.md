@@ -1,0 +1,48 @@
+This page will show information regarding the error in its title.
+
+## WHAT IS A DATAFILE
+This page will say "the game's datafile" a lot. It is used to mean
+- data.win on Windows
+- game.unx on Linux/Mac(?)
+- game.droid on Android
+- game.ios on iOS
+
+I'll also be adding "(the data.win)" because most of you are probably unfortunately on Windows.
+
+## What It Means
+
+g3man stores a clean, unmodified copy of the game's datafile (the data.win) in `g3man/clean_data.win` in the game's directory.
+When you select a game, g3man will try loading this file. When you apply a set of mods, it makes changes to the file and saves the result as the game's new datafile.
+
+The error means that g3man has failed to load this file. It cannot apply mods to the game.
+
+## What To Do
+
+- If you have modified `g3man/clean_data.win` directly, then that's probably why it now fails to load. See the Restoring section.
+
+- If you have modified the game's datafile (data.win) without using g3man, and then, when prompted by g3man, opted to update the clean datafile, that's probably why it now fails to load. See the Restoring section.
+
+- If you have updated the game, and then, when prompted by g3man, opted to update the clean datafile, it's possible that the new update to the game is unreadable by UndertaleModLib. If this is the case, your only option would be to downgrade.
+
+## Restoring the clean data.win
+1. Obtain the game's clean datafile by redownloading it.
+
+- On Steam, you can instead right-click the game, go to Properties -> Installed Files -> Verify integrity of game files, which will restore the datafile for you.
+
+2. Copy the datafile (the data.win) and replace `g3man/clean_data.win` with it.
+3. Restart g3man
+
+## If All Else Fails
+
+A bug report would be appreciated. Though, please make sure that it goes in the right place.
+
+- If you can open `g3man/clean_data.win` in UndertaleModTool, please open an issue in the [g3man repository](https://github.com/skirlez/g3man/issues).
+
+- If you cannot open `g3man/clean_data.win` in UndertaleModTool, you should open an issue in their repository to let them know.
+
+Make sure to follow each repository's issue template/guidelines.
+
+
+
+
+
