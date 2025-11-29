@@ -7,7 +7,7 @@ This page will say "the game's datafile" a lot. It is used to mean
 - game.droid on Android
 - game.ios on iOS
 
-I'll also be adding "(the data.win)" when referring to the datafile, because most of you are probably unfortunately on Windows.
+I'll also be adding "(the data.win)" when referring to the datafile, because most of you are probably unfortunately on Windows, or using Wine/Proton.
 
 Of note is the fact that unlike the datafile, `g3man/clean_data.win` has that exact name on every platform, not just Windows.
 
