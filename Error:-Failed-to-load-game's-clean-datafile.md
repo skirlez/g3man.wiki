@@ -21,6 +21,8 @@ The error means that g3man has failed to load this file. It cannot apply mods to
 
 ## What To Do
 
+- If you have removed `g3man/clean_data.win` or it is inexplicably missing, **See the Restoring section.**
+
 - If you have modified `g3man/clean_data.win` directly, then that's probably why it now fails to load. **See the Restoring section.**
 
 - If you have modified the game's datafile (data.win) without using g3man, and then, when prompted by g3man, opted to update the clean datafile, that's probably why it now fails to load. **See either the Restoring or Downgrading sections.**
