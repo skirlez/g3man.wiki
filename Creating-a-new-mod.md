@@ -39,12 +39,13 @@ Then, you may download the source code (circled red), or use the GitHub template
 # Type B Exclusive Adventure: GameMaker Version
 (Skip this section if you are making a Type C mod)
 
-To make a Type B mod, you have to know roughly what GameMaker version the game is.
-UndertaleModTool is *fairly* accurate at displaying this in the titlebar:
+To make a Type B mod, you have to know *roughly* what GameMaker version the game is. <br>
+In my experience, I haven't really had a bad version choice not work, but it could cause issues with discrepancies in features, for example. So try your best.
+
+
+UndertaleModTool is *fairly* accurate at displaying the version in the titlebar:
 
 <img alt="image" src="https://github.com/user-attachments/assets/0fc46aa5-8f86-4a54-9992-f8cbe47fbdd1" />
-
-In my experience, I haven't really had a bad version choice not work, but it could cause issues with discrepancies in features, for example.
 
 Once you have the version, head over to https://releases.gamemaker.io (or https://gms.yoyogames.com/ReleaseNotes.html if it's not recent)
 and download the corresponding IDE version.
