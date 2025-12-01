@@ -72,7 +72,7 @@ Create a new GameMaker project in that directory (name does not matter). Rename 
 The templates come with Python scripts to build (in the case of Type B), package, and run (test) the mod.
 The first thing you should do is configure these.
 
-For Type C, these are in the repository's root (initial) directory.
+For Type C, these are in the root (initial) directory.
 For Type B, these are in the `g3man` folder.
 
 1. Copy `.user-config-template.ini` and rename it to `user-config.ini`.
