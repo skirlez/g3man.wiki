@@ -53,13 +53,18 @@ and download the corresponding IDE version.
 
 (It'll be needed later on)
 
+### Upgrading the default GameMaker Project
 
 The Type B template comes with a GameMaker project with IDE version 2023.4.0.84.
 In modern versions of GameMaker, you can open ProjectTool from Tools -> Project Tool, and convert the project like so:
 
 <img alt="image" src="https://github.com/user-attachments/assets/5ee79997-5b82-4571-a0aa-b463405948ec" />
 
+
 You're on your own for converting it on versions that don't have ProjectTool. It asks you to give it a new folder, and it's kind of annoying. You can figure it out.
+
+It may be easier to just recreate the project entirely. Delete `g3man-mod.yyp`, `g3man-mod.resource_order`, `rooms`, `options`.
+Create a new GameMaker project in that directory (name does not matter). Rename the default room to `g3man_must_exist` so g3man knows to filter it. (A room is required to exist for the project to build)
 
 # Build Scripts
 
