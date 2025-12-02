@@ -5,7 +5,7 @@
     - [Creating a new mod](https://github.com/skirlez/g3man/wiki/Creating-a-new-mod)
     - Errors
         - [Failed to load the game's clean datafile](https://github.com/skirlez/g3man/wiki/Error:-Failed-to-load-game's-clean-datafile)
-
+    - [Design and History](https://github.com/skirlez/g3man/wiki/Design-and-History)
 - gmlp
   - [Introduction to gmlp](https://github.com/skirlez/g3man/wiki/Introduction-to-gmlp)
   - [Language basics of gmlp](https://github.com/skirlez/g3man/wiki/Language-basics-of-gmlp)
