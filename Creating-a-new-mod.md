@@ -67,14 +67,55 @@ You're on your own for converting it on versions that don't have ProjectTool. It
 It may be easier to just recreate the project entirely. Delete `g3man-mod.yyp`, `g3man-mod.resource_order`, `rooms`, `options`.
 Create a new GameMaker project in that directory (name does not matter). Rename the default room to `g3man_must_exist` so g3man knows to filter it. (A room is required to exist for the project to build)
 
-# Build Scripts
+# Mod Structure and Build Scripts
 
-The templates come with Python scripts to build (in the case of Type B), package, and run (test) the mod.
+## Structure
+For both types, there is a folder made for things specific to the mod.
+
+For Type C, this is the root (initial) directory (as your whole project is JUST a mod with no GM project) <br>
+For Type B, this is the `g3man` folder.
+
+From now on, I'll be writing this section for Type B. Just remember that when I refer to the `g3man` folder, for Type C it means the root (initial) directory.
+
+This folder has the following structure:
+- base
+    - mod
+         - mod.json
+    - profile.json
+- build.py
+- package.py
+- apply.py
+- .user-config-template.ini
+
+Your **mod's definition** is in `base/mod/mod.json`.
+For the page documenting this file's variables, see TODO.
+
+Your **mod's profile definition** is in `base/profile.json`.
+As you will see, the packaging script packages your mod as a g3man profile. This file controls variables related to this profile.
+You should only care about this if you are distributing your mod as a g3man profile.
+
+
+## Scripts
+The Python scripts are there to build (in the case of Type B), package, and apply (test) the mod.
 The first thing you should do is configure these.
-
-For Type C, these are in the root (initial) directory.
-For Type B, these are in the `g3man` folder.
 
 1. Copy `.user-config-template.ini` and rename it to `user-config.ini`.
    (Alternatively, trying to run any of the scripts will do this for you)
 2. Open the file up for editing, and fill in the variables.
+
+Here's the list of the scripts at your disposal:
+
+### build.py
+Builds the mod's GameMaker project, and places the output in the `g3man/igor` folder. All the variables needed for this script are marked, and you do not have to fill them for Type C.
+
+### package.py
+Builds the mod if necessary, and packages it as a g3man profile, with the output profile folder being in `out`.
+`out` copies everything from `base`, which should contain your mod's definition in `base/mod`, along with a `profile.json`,
+and any other mods that you want to be included in the final profile folder.
+
+### apply.py
+Builds (if necessary) and packages the mod as a g3man profile, then launches g3man to apply it for you.
+
+# Distributing your mod
+Run the `package.py` script, and copy the contents of the `g3man/out/mod` folder to a ZIP file.
+Others can then import your mod from that ZIP.
