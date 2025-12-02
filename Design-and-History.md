@@ -30,6 +30,7 @@ New features mainly included:
 - Should work for any game
 - Mod profiles to switch between sets of mods
 - Mod scripting
+- gmlp, a saner patching language
 
 ## frida
 To replace Endless Void's Bash/Batch system, I rewrote it in Python. This is what frida is now. It took like a fifth of the effort to write, is much cleaner overall, and I didn't have to do it twice over in each language.
