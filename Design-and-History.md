@@ -32,6 +32,12 @@ New features mainly included:
 - Mod scripting
 - gmlp, a saner patching language
 
+## gmlpweb
+
+hexfae, who made the level server for Void Stranger ([Void Voyager](https://github.com/hexfae/voyager/)), created gmlpweb after we realized something like that would be possible. It uses [Blazor](https://dotnet.microsoft.com/en-us/apps/aspnet/web-apps/blazor) in order to compile gmlp's C# core into WebAssembly so it can be run on the browser, and everything is done client-side. It also inadvertently has the Underanalyzer decompiler and compiler built in, fully on the browser, which is fun. 
+
+It also supports a disassembly view, so you can use it like a [Compiler Explorer](https://godbolt.org/) but for GameMaker, if you really want to.
+
 ## frida
 To replace Endless Void's Bash/Batch system, I rewrote it in Python. This is what frida is now. It took like a fifth of the effort to write, is much cleaner overall, and I didn't have to do it twice over in each language.
 
