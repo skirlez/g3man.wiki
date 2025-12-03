@@ -1,4 +1,4 @@
-# Adding New Things
+# Adding new things
 
 In order to add new objects/sprites/audio/code into the game, simply make them in your mod's GameMaker project.
 
