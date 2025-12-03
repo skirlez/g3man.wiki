@@ -4,6 +4,8 @@
     - [Why g3man was made](https://github.com/skirlez/g3man/wiki/Why-g3man-was-made)
     - [Creating a new mod](https://github.com/skirlez/g3man/wiki/Creating-a-new-mod)
     - [Adding new things](https://github.com/skirlez/g3man/wiki/Adding-new-things)
+    - [Fakes and Overrides](https://github.com/skirlez/g3man/wiki/Fakes-and-Overrides)
+    - [Code Entrypoint](https://github.com/skirlez/g3man/wiki/Code-Entrypoint)
     - [Distributing your mod](https://github.com/skirlez/g3man/wiki/Distributing-your-mod)
     - Errors
         - [Failed to load the game's clean datafile](https://github.com/skirlez/g3man/wiki/Error:-Failed-to-load-game's-clean-datafile)
