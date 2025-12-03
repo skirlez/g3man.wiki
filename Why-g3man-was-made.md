@@ -31,7 +31,7 @@ g3man attempts to solve these problems while staying firmly in GameMaker land, a
 	The patch format is designed to be incredibly simple, and to be as compatible as possible with other patches (so several patches can modify the same file).
 	It's also made in a way where you can decide how "robust" your patch should be when it comes to surviving updates, in case you want or don't want to put in extra effort.
 
-	For documentation and examples, check TODO.
+	For documentation and examples, check the gmlp section in the wiki's sidebar.
 
 2. Data merging
 
