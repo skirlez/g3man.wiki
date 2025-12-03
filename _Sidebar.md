@@ -5,6 +5,7 @@
     - [Creating a new mod](https://github.com/skirlez/g3man/wiki/Creating-a-new-mod)
     - [Adding new things](https://github.com/skirlez/g3man/wiki/Adding-new-things)
     - [Fakes and Overrides](https://github.com/skirlez/g3man/wiki/Fakes-and-Overrides)
+    - [mod.json](https://github.com/skirlez/g3man/wiki/mod.json)
     - [Code Entrypoint](https://github.com/skirlez/g3man/wiki/Code-Entrypoint)
     - [Distributing your mod](https://github.com/skirlez/g3man/wiki/Distributing-your-mod)
     - Errors
