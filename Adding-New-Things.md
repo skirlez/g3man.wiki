@@ -1,6 +1,6 @@
 # Adding New Things
 
-As was said earlier, in order to add new objects/sprites/audio/code into the game, simply make them in the mod's GameMaker project.
+In order to add new objects/sprites/audio/code into the game, simply make them in your mod's GameMaker project.
 
 Frida will build your project for you and place the output datafile (the file containing the compiled code/objects/sprites/audio from your project) as `out/MOD_NAME/mod_data.win`. 
 
