@@ -127,8 +127,3 @@ Builds (if necessary) and packages the mod as a g3man profile, then launches g3m
 # Where To Next
 
 See [Adding new things](https://github.com/skirlez/g3man/wiki/Adding-new-things) or [Introduction to gmlp](https://github.com/skirlez/g3man/wiki/Introduction-to-gmlp)
-
-
-# Distributing your mod
-Run `python3 frida.py package`, and copy the contents of the `g3man/out/mod` folder to a ZIP file.
-Others can then import your mod from that ZIP.
