@@ -23,9 +23,11 @@ In Endless Void's case, there's a special UndertaleModTool script used (`g3man/c
 ### Type A
 Doesn't exist yet. In the future it may.
 
-<br><br>
+## If You're Unsure
+I would recommend just making a Type B mod. There's not any downside other than your project having an empty GameMaker project if you decide not to add anything to it.
 
-If you're unsure, I would recommend just making a Type B mod, as there's not any downside other than your project having an empty GameMaker project if you decide not to add anything to it.
+Again, a Type C mod is not able to add new features as effectively, unless it utilizes a library mod like Nubby's Forgery, which is game-specific.
+In general, they're only good for specific code patches.
 
 # Downloading the template
 
@@ -82,13 +84,11 @@ This folder has the following structure:
     - mod
          - mod.json
     - profile.json
-- build.py
-- package.py
-- apply.py
-- .user-config-template.ini
+- frida.py
+- .frida-config-template.ini
 
 Your **mod's definition** is in `base/mod/mod.json`.
-For the page documenting this file's variables, see TODO.
+For the page documenting this file's variables, see its [page](https://github.com/skirlez/g3man/wiki/mod.json).
 
 Your **mod's profile definition** is in `base/profile.json`.
 As you will see, the packaging script packages your mod as a g3man profile. This file controls variables related to this profile.
@@ -121,6 +121,13 @@ and any other mods that you want to be included in the final profile folder.
 
 ### apply
 Builds (if necessary) and packages the mod as a g3man profile, then launches g3man to apply it for you.
+
+
+
+# Where To Next
+
+See [Adding new things](https://github.com/skirlez/g3man/wiki/Adding-new-things) or [Introduction to gmlp](https://github.com/skirlez/g3man/wiki/Introduction-to-gmlp)
+
 
 # Distributing your mod
 Run `python3 frida.py package`, and copy the contents of the `g3man/out/mod` folder to a ZIP file.
