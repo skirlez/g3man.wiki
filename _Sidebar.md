@@ -14,6 +14,7 @@
 - gmlp
   - [Introduction to gmlp](https://github.com/skirlez/g3man/wiki/Introduction-to-gmlp)
   - [Language basics of gmlp](https://github.com/skirlez/g3man/wiki/Language-basics-of-gmlp)
-  - [Good Principles for Compatibility](https://github.com/skirlez/g3man/wiki/Good-Principles-for-Compatibility)
+  - [List of Operations(https://github.com/skirlez/g3man/wiki/List-of-Operations)
   - ["Last" operations](https://github.com/skirlez/g3man/wiki/%22Last%22-operations)
+  - [Good Principles for Compatibility](https://github.com/skirlez/g3man/wiki/Good-Principles-for-Compatibility)
   - [Writing and adding gmlp patches to your mod](https://github.com/skirlez/g3man/wiki/Writing-and-adding-gmlp-patches-to-your-mod)
