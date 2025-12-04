@@ -34,13 +34,12 @@ Some operations require strings, like `find_line_with(str)`
 Strings in gmlp start and end with the single quote: `'`
 (This is because it is not a character used in gml)
 
-Strings in gmlp can be multi-line. This is valid:
+
+
+If you actually wish to write the `'` character, you may **escape** it with `\`
 ```php
-write('
-a = 0
-b = 0
-c = 0
-')
+write('show_message("Don\'t wait, Don\'t wait."')
+write('show_message("Especially, the don\'t."')
 ```
 
 You may mark a string as a regular expression (when it makes sense) by including an `r` before the `'` character:
@@ -48,8 +47,11 @@ You may mark a string as a regular expression (when it makes sense) by including
 find_line_with(r'\d+')
 ```
 
-If you actually wish to write the `'` character, you may **escape** it with `\`
+Strings in gmlp can be multi-line. This is valid:
 ```php
-write('show_message("Don\'t wait, Don\'t wait."')
-write('show_message("Especially, the don\'t."')
+write('
+a = 0
+b = 0
+c = 0
+')
 ```
