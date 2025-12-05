@@ -2,7 +2,7 @@
 
 In a g3man GameMaker project, sometimes you may want to make an object inherit from an object in the vanilla game. To do this, you can declare a fake object by just making a blank object with the same name.
 
-These are known as fake resources, and they (should) work for resource type.
+These are known as fake assets, and they (should) work for asset type.
 
 Example:
 
@@ -27,9 +27,9 @@ Well, this picture isn't very convincing. BUT that is in fact the "real" obj_Int
 
 # Overrides
 
-You can also override resources entirely.
+You can also override assets entirely.
 
-An override resource is declared by naming it `g3man_override_x`, where `x` is the resource you're overriding.
+An override asset is declared by naming it `g3man_override_x`, where `x` is the asset you're overriding.
 
 
 `obj_Interactable` does not have any events by default in Nubby's Number Factory. Let's override it with our own version which has an Alarm 4 event.
