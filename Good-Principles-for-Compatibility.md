@@ -12,12 +12,16 @@ if (condition)
 ```
 If you want to remove or override it entirely, you COULD use `write_replace`... But if another mod tries to do the same, there will be a patch conflict.
 
-Instead, use `write`:
+Instead, use `write_and_condition`:
 
 ```php
 find_line_with('if (condition)')
-write('&& false') // if you want to remove the if
-write('&& false || my_condition') // if you want to override the if entirely with your own condition
+// if you want to remove the if
+write_and_condition('false')
+
+// if you want to override the if entirely with your own condition
+write_and_condition('false')
+write_or_condition('my_condition') 
 ```
 In case two mods try to override the if in this way, the one with the highest priority will win out.
 
