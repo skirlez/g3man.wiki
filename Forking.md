@@ -68,4 +68,4 @@ b = 0;
 
 `move_to_start(), move_to_end(), move_to(line)` will all do this for the same reason.
 
-You can also unify by using [`consolidate_into_top`](https://github.com/skirlez/g3man/wiki/List-of-Operations#consolidate_into_topnumber) or [`consolidate_into_bottom`](https://github.com/skirlez/g3man/wiki/List-of-Operations#consolidate_into_bottomnumber)
+You can also unify by using [`consolidate_into_top(number)`](https://github.com/skirlez/g3man/wiki/List-of-Operations#consolidate_into_topnumber) or [`consolidate_into_bottom(number)`](https://github.com/skirlez/g3man/wiki/List-of-Operations#consolidate_into_bottomnumber)
