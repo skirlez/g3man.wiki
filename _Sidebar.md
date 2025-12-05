@@ -7,6 +7,8 @@
     - [Fakes and Overrides](https://github.com/skirlez/g3man/wiki/Fakes-and-Overrides)
     - [mod.json](https://github.com/skirlez/g3man/wiki/mod.json)
     - [Code Entrypoint](https://github.com/skirlez/g3man/wiki/Code-Entrypoint)
+    - [Included Files, g3man, and You](https://github.com/skirlez/g3man/wiki/Included-Files,-g3man-and-You)
+    - [Checking if the mod is merged at runtime](https://github.com/skirlez/g3man/wiki/Checking-if-the-mod-is-merged-at-runtime)
     - [Distributing your mod](https://github.com/skirlez/g3man/wiki/Distributing-your-mod)
     - Errors
         - [Failed to load the game's clean datafile](https://github.com/skirlez/g3man/wiki/Error:-Failed-to-load-game's-clean-datafile)
