@@ -39,7 +39,7 @@ hexfae, who made the level server for Void Stranger ([Void Voyager](https://gith
 It also supports a disassembly view, so you can use it like a [Compiler Explorer](https://godbolt.org/) but for GameMaker, if you really want to.
 
 ## frida
-To replace Endless Void's Bash/Batch system, I rewrote it in Python. This is what frida is now. It took like a fifth of the effort to write, is much cleaner overall, and I didn't have to do it twice over in each language.
+To replace Endless Void's Bash/Batch build scripts, I rewrote them in Python. This is what frida is now. It took like a fifth of the effort to write, is much cleaner overall, with better errors and more functionality, and I didn't have to do it twice over in each language.
 
 And WOW Bash sucks but FUCK batch especially.
 
