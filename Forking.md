@@ -30,7 +30,7 @@ bar();
 foo();
 ```
 
-Each caret gets to maintain its own Scope
+Each caret gets to maintain its own [Scope](https://github.com/skirlez/g3man/wiki/Scopes).
 
 ## Unifying
 
