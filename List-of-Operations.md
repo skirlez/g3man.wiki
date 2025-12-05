@@ -99,23 +99,25 @@ In large code files with repeated reuse of variables and patterns, this could be
 ## `exit_scope()`
 Makes it so all carets' scopes are set to be the whole file again, as they are when the patch execution begins.
 
-## `skip_next_scope`
+## `skip_scope()`
 Moves every caret to the end of the next scope.
 
 
 Example:
 ```gml
 // <--- caret is here
-b = 0
-{
 a = 0
+{
+b = 0 // <--- or here
+c = 0
 }
 ```
 after running `skip_next_scope()`:
 
 ```gml
-b = 0
-{
 a = 0
+{
+b = 0
+c = 0
 } // <--- caret is here
 ```
