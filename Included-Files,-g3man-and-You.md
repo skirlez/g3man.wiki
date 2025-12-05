@@ -3,10 +3,10 @@ g3man fully supports mods having their own included files. It doesn't to do much
 
 You just need to remember that when your game is merged, your assets **won't be in the same folder as the datafile**.
 
-They will instead be in `g3man/(currently applied profile)/(your mod's folder name)`.
+They will instead be in `g3man/(currently applied profile)/(your mod ID)`.
 
 g3man creates a Symlink/Junction called g3man_applied_profile that leads directly to the applied profile, so all you really have to do
-is read from `g3man_applied_profile/(your mod's folder name)`.
+is read from `g3man_applied_profile/(your mod ID)`.
 
 If your mod can be run either standalone or merged, [you can add a check for whether or not you are running in a merged or standalone context](https://github.com/skirlez/g3man/wiki/Checking-if-the-mod-is-merged-at-runtime), and do something like:
 
