@@ -112,7 +112,7 @@ b = 0 // <--- or here
 c = 0
 }
 ```
-after running `skip_next_scope()`:
+after running `skip_scope()`:
 
 ```gml
 a = 0
