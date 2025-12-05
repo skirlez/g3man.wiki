@@ -14,6 +14,8 @@
 - gmlp
   - [Introduction to gmlp](https://github.com/skirlez/g3man/wiki/Introduction-to-gmlp)
   - [Language basics of gmlp](https://github.com/skirlez/g3man/wiki/Language-basics-of-gmlp)
+  - [Forking](https://github.com/skirlez/g3man/wiki/Forking)
+  - [Scopes](https://github.com/skirlez/g3man/wiki/Scopes)
   - [List of Operations](https://github.com/skirlez/g3man/wiki/List-of-Operations)
   - ["Last" operations](https://github.com/skirlez/g3man/wiki/%22Last%22-operations)
   - [Good Principles for Compatibility](https://github.com/skirlez/g3man/wiki/Good-Principles-for-Compatibility)
