@@ -12,7 +12,7 @@ If your mod can be run either standalone or merged, [you can add a check for whe
 
 ```gml
 if (global.is_merged) {
-    global.g3man_prepend = "g3man_applied_profile/mod_name"
+    global.g3man_prepend = "g3man_applied_profile/mod_id"
 }
 else
     global.g3man_prepend = ""
