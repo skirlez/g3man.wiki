@@ -68,7 +68,7 @@ Example:
 ```php
 find_all_lines_with('foo()')
 consolidate_into_top(2)
-// Now we are only dealing with the first two invocations foun
+// Now we are only dealing with the first two invocations of foo()
 ```
 ## `consolidate_into_bottom(number)`
 Identical to `consolidate_into_top(number)`, but only keeps around carets on the highest line numbers.
