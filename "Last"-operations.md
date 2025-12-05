@@ -140,6 +140,6 @@ Consequently, the braces will be:
 As intended by both of you.
 
 In this specific example, it's only necessary for the higher priority mod to use `write_last` - it doesn't matter if your mod uses it, because
-one the other mod does, it'll write its brace after yours. **But priority is not guaranteed!**
+once the other mod does, it'll write its brace after yours. **But mod priority is not guaranteed!**
 
 I hope this is enough to show why, when you are closing your own brace, it's important to use a "last" operation - either at the closing write operations as demonstrated, but doing so at the beginning writes also works (the important thing is that it switches between non-last and last.) If you follow this guideline, your patch will not be able to create such problems.
