@@ -2,7 +2,7 @@
 
 In order to add new objects/sprites/audio/code into the game, simply make them in your mod's GameMaker project.
 
-Frida will build your project for you and place the output datafile (the file containing the compiled code/objects/sprites/audio from your project) as `out/MOD_NAME/mod_data.win`. 
+Frida will build your project for you and place the output datafile (the file containing the compiled code/objects/sprites/audio from your project) as `out/MOD_ID/mod_data.win`. 
 
 So, if you set `mod.json`'s `datafile_path` variable to `"mod_data.win"` (set by default in the template),
 g3man will find that datafile, and take each of those code/object/sprite/audio entries and directly append them into the game.
@@ -17,7 +17,7 @@ In this project I have added an object, a room, and a sprite:
 
 When applying the mod, frida:
 - Builds this project
-- Places the output in out/MOD_NAME/mod_data.win
+- Places the output in out/MOD_ID/mod_data.win
 - Calls g3man
 
 g3man then:
