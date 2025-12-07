@@ -44,7 +44,7 @@ it compiles down to: <br>
 instance_create_depth(x, y, 0, 1)
 ```
 
-So if you run this code inside the modded game, it will use the object with index 1 ***from the original game***, thus creating the wrong object. If the original game had 100 objects, `obj_my_cool_object` would be index 101 in the final merged data.win. And that's only if your mod is the only one adding new objects! You cannot predict what the index will be ahead of time.
+So if you run this code inside the modded game, it will use the object with index 1 ***from the original game***, thus creating the wrong object. If the original game had 100 objects, `obj_my_cool_object` would be index 101 in the final merged datafile. And that's only if your mod is the only one adding new objects! You cannot predict what the index will be ahead of time.
 
 ## What to do about it
 - Whenever you're writing code ***in your GameMaker project***:
