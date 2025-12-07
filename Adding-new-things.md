@@ -29,7 +29,7 @@ The result:
 <img alt="image" src="https://github.com/user-attachments/assets/51136ac9-7bd9-41e6-80c3-799595a36ff3" />
 
 # Watch out!
-You may not have known this, but all GameMaker asset references in code compile down to indices.
+You might not have known this, but all GameMaker asset references in code compile down to indices.
 
 For example, `a = obj_my_cool_object` will compile down to `a = index`, where index is just a number (the asset index of `obj_my_cool_object`).
 
