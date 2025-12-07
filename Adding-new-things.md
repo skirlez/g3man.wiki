@@ -33,7 +33,7 @@ You might not have known this, but all GameMaker asset references in code compil
 
 For example, `a = obj_my_cool_object` will compile down to `a = index`, where index is just a number (the asset index of `obj_my_cool_object`).
 
-The problem is that g3man appends all of your assets AFTER the vanilla assets. So, all of their indices will be wrong.
+The problem is that g3man appends all of your assets AFTER the vanilla assets. So, all of their indices will be offset.
 
 If `obj_my_cool_object` had an index of 1, then when you run code like: <br>
 ```gml
