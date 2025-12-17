@@ -12,8 +12,7 @@ Yet, basic things you'd expect with mods for other games are usually not possibl
 - You cannot load several mods at once
 - When a game updates, *all* mods break 
 
-This is not the fault of UndertaleModTool - due to the fact that all the data and code for GameMaker games are inside a single binary file, it is basically impossible
-to distribute patches for it in a manner that works with several mods applied at the same time.
+This is not the fault of UndertaleModTool - due to the fact that all the data and code for GameMaker games are inside a single binary file, it is not possible to have two mods run at once if all mods do is distribute a differential patch for the datafile (as differential patches, like .xdelta, are meant to apply to a specific file with an exact array of bytes).
 
 Additionally, when a game updates, that update is of course pushed as a new data.win. So none of the old patches work for it, and for mods to update,
 mod creators have to manually reconstruct the mod with the new data.win as a base.
