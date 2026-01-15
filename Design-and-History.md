@@ -2,7 +2,7 @@ This page discusses g3man's design and history
 
 ## Void Stranger Endless Void
 Void Stranger Endless Void (EV) is as of now the biggest mod utilizing g3man, but predates it by a lot.
-It is the first "proto-g3man" mod, and to my knowledge the first ever GameMaker mod to utilize the "data merging" idea, where the mod has its own GameMaker project. It used an UndertaleModTool .csx script for the merging, an archaeic custom made patching language, and a series of Bash/Batch scripts for its build system.
+It is the first "proto-g3man" mod, to my knowledge the first ever GameMaker mod to utilize the data merging idea, where the mod has its own GameMaker project whose assets get copied to the base game by reading from its datafile. It used an UndertaleModTool .csx script for the merging, an archaeic custom made patching language, and a series of Bash/Batch scripts for its build system.
 
 ## Nubby's Forgery
 Nubby's Forgery is another mod I wrote that now uses g3man. When I wanted to write a modloader for Nubby's Number Factory, taking EV's mod structure seemed like a good choice. Forgery could load its own "sub mods", and they run code using the [Catspeak](https://github.com/katsaii/catspeak-lang) scripting language.
