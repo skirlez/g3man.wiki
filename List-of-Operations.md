@@ -158,6 +158,6 @@ write_or_condition('my_condition')
 
 
 ## `write_else_if(condition)`
-See [Extending if-else chains](github.com/skirlez/g3man/wiki/Good-Principles-for-Compatibility/fa0b71ef417b73907d635c9f80588b305fb8c17b#extending-if-else-chains)
+See [Extending if-else chains](https://github.com/skirlez/g3man/wiki/Good-Principles-for-Compatibility/fa0b71ef417b73907d635c9f80588b305fb8c17b#extending-if-else-chains)
 ## `write_else()`
-See [Extending if-else chains](github.com/skirlez/g3man/wiki/Good-Principles-for-Compatibility/fa0b71ef417b73907d635c9f80588b305fb8c17b#extending-if-else-chains)
+See [Extending if-else chains](https://github.com/skirlez/g3man/wiki/Good-Principles-for-Compatibility/fa0b71ef417b73907d635c9f80588b305fb8c17b#extending-if-else-chains)
