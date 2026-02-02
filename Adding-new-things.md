@@ -51,19 +51,34 @@ So if you run this code inside the modded game, it will use the object with inde
 
   Obtain asset indices at runtime with `asset_get_index`.
 
-  Doing:
   ```gml
   instance_create_depth(x, y, 0, asset_get_index("obj_my_cool_object"))
   ```
-  will work anywhere, as the index is obtained dynamically when that line is executed.
+  This will work anywhere, as the index is obtained dynamically when that line is executed.
   I recommend setting up a macro like:
   ```gml
   #macro agi asset_get_index
   ```
-  to save your fingers.
+  to save your fingers.  
+
+  <br>
+  Of note: Function calls are not compiled down to indices, so you can call your own project's functions as you wish.
+
+  However, if you simply try to invoke a function
+  from the base game while it isn't present in your project, the compiler will interpret that as you trying
+  to invoke a function stored in the variable with that name. Which will likely then crash your game since the variable
+  isn't defined.
+
+  So, for vanilla functions, you should still use `asset_get_index` before calling.
+
+  If there's a function in the vanilla game with the signature `base_game_func(arg1, arg2)`, it should be called like so:
+  ```gml
+  asset_get_index("base_game_func")(arg1, arg2)
+  ```
+
 - Whenever you're writing code ***inside gmlp patches***:
 
-  You can use object names directly.
+  You can use asset names directly.
   
   This is because patches run after the datafiles get merged, so the compiler
   will resolve the asset name correctly.
