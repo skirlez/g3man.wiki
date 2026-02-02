@@ -13,7 +13,7 @@ Of note is the fact that unlike the datafile, `g3man/clean_data.win` has that ex
 
 ## What It Means
 
-g3man stores a clean, unmodified copy of the game's datafile (the data.win) in `g3man/clean_data.win` in the game's directory.
+g3man stores a clean, unmodified copy of the game's datafile (the data.win) in `g3man/clean_data.win` **in the game's directory**.
 When you select a game, g3man will try loading this file. When you apply a set of mods, it makes changes to the file and saves the result as the game's new datafile.
 
 
