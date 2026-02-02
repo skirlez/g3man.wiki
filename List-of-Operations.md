@@ -140,7 +140,7 @@ write_and_condition('false')
 ```
 
 ## `write_or_condition(condition)`
-Same as `write_and_condition`, but with an OR (`||`).
+Adds `condition` to the statement the caret is currently on, using an OR (`||`).
 
 **This operation can only be used when the caret is on an `if` or `while` statements!**
 
