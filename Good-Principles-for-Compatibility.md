@@ -25,7 +25,7 @@ write_or_condition('my_condition')
 ```
 In case two mods try to override the if in this way, the one with the highest priority will win out.
 
-### Extending else-if-else chains
+### Extending if-else chains
 Say you have some if like:
 ```gml
 if (condition) 
