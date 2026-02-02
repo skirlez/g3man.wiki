@@ -73,7 +73,7 @@ If two mods use `write_else`, it'll put them in the same `else` block (with resp
 
 You would use `write_else` like:
 ```php
-write_after_else('
+write_else('
 	// more code...
 ')
 ```
