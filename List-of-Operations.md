@@ -73,6 +73,7 @@ consolidate_into_top(2)
 ## `consolidate_into_bottom(number)`
 Identical to `consolidate_into_top(number)`, but only keeps around carets on the highest line numbers.
 
+
 ## `enter_scope()`
 Limits all carets to the scope they are currently in.
 
@@ -120,4 +121,36 @@ a = 0
 b = 0
 c = 0
 } // <--- caret is here
+```
+
+
+## `write_and_condition(condition)`
+Adds `condition` to the statement the caret is currently on, using an AND (`&&`).
+
+**This operation can only be used when the caret is on an `if` or `while` statements!**
+Example:
+```php
+find_line_with('if (condition)')
+
+write_and_condition('my_condition')
+// result: (if (condition && my_condition))
+
+write_and_condition('false')
+// result: (if (condition && false)) => the condition will never be met
+```
+
+## `write_or_condition(condition)`
+Same as `write_and_condition`, but with an OR (`||`)
+**This operation can only be used when the caret is on an `if` or `while` statements!**
+
+Example:
+```php
+find_line_with('if (condition)')
+
+write_or_condition('true')
+// result: (if (condition || true)) => the condition will always be met
+
+write_and_condition('false')
+write_or_condition('my_condition') 
+// result: (if (condition && false) || my_condition) => same as (if (my_condition)), the if has been overriden
 ```
