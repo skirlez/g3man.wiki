@@ -78,8 +78,8 @@ Example:
 ```json
 "depends" : [
     {
-      "mod_id" : "library_name",
-      "versions" : ["2.0"],
+      "mod_id" : "library_id",
+      "versions" : ["2.0", "2.1"],
       "order" : "irrelevant"
     }
 ],
