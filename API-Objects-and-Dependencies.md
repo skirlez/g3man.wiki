@@ -8,6 +8,12 @@ Some library mods can provide what are called "API objects". In order to not pol
 Additionally, this object can be *versioned*: i.e, `global.libraryname_3` for the third iteration of the API.
 If a library provides such API objects, then mods depending on an older version of the library can still work with newer versions, provided that the library still creates and maintains `global.libraryname_3`. This is actually just a convention though, and is not enforced, but it's a good idea to do so.
 
+What's so nice about this is that you can create a macro, like
+```gml
+#macro LIBRARYNAME global.libraryname_3
+```
+to abstract all of this away.
+
 ## Imports
 In `mod.json`, you can declare that your mod *needs* an API object to run using the `"imports"` field.
 For example:
