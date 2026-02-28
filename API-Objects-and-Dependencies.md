@@ -15,7 +15,7 @@ For example:
 "imports": [
   {
     "name" : "libraryname_3",
-    "contingency_type" : "recommend",
+    "contingency_type" : "suggest",
     "contingency": {
       "mod_name" : "Library Name",
       "link" : "(link to download this library)"
@@ -24,7 +24,7 @@ For example:
 ],
 ```
 This import entry contains the name of the desired API object (`"libraryname_3"`). 
-In case it is missing, it defines a "contingency". Right now the only supported contingency is `"recommend"`, which displays a message to the user, telling them to download some mod that provides the required API object, and giving them the link to it.
+In case it is missing, it defines a "contingency". Right now the only supported contingency is `"suggest"`, which displays a message to the user, telling them to download some mod that provides the required API object, and giving them the link to it.
 
 In the future we could potentially have a `"autoinstall"` contingency, for example.
 
