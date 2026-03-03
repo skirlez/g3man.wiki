@@ -1,6 +1,7 @@
 ## Building g3man
+
 ### Nix/NixOS
-Run:
+The included flake has package and devshell outputs, i.e. you can:
 ```bash
 nix develop
 dotnet build g3man
