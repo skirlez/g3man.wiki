@@ -7,7 +7,7 @@ dotnet build g3man
 ```
 or:
 ```bash
-nix build g3man
+nix build
 ```
 
 ### Linux (Other)
