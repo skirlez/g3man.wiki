@@ -5,6 +5,7 @@
     - [Creating a new mod](https://github.com/skirlez/g3man/wiki/Creating-a-new-mod)
     - [Adding new things](https://github.com/skirlez/g3man/wiki/Adding-new-things)
     - [Fakes and Overrides](https://github.com/skirlez/g3man/wiki/Fakes-and-Overrides)
+    - [Dependencies and API Objects](https://github.com/skirlez/g3man/wiki/Dependencies-and-API-Objects)
     - [mod.json](https://github.com/skirlez/g3man/wiki/mod.json)
     - [Code Entrypoint](https://github.com/skirlez/g3man/wiki/Code-Entrypoint)
     - [Included Files, g3man, and You](https://github.com/skirlez/g3man/wiki/Included-Files,-g3man-and-You)
