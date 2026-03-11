@@ -7,8 +7,9 @@ Library mods can provide what are called "API objects": They create a global str
 
 You could also provide other asset types through API objects (either by just having a struct variable that isn't a function, or through "getter" functions).
 
-Additionally, API objects can be *versioned*: i.e, `global.libraryname_3` for the third iteration of the API.
-If a library provides such API objects, then mods depending on an older version of the library can still work with newer versions, provided that the library still creates and maintains `global.libraryname_3`. This is actually just a convention though, and is not enforced, but it's a good idea to do so.
+Additionally, API objects can be *versioned*: i.e, `global.libraryname_3` for the third iteration of the API, or `global.libraryname_5_1_2` if you enjoy SemVer.
+
+If a library provides such API objects, then mods depending on an older version of the library can still work with newer versions, provided that the library still creates and maintains `global.libraryname_3`. Versioning is just a convention though, and is not enforced, but it's a good idea to do so.
 
 What's so nice about this is that you can create a macro, like
 ```gml
