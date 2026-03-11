@@ -3,9 +3,11 @@ This page is meant for g3man version 6, which is not yet out. These features are
 
 
 # API Objects
-Library mods can provide what are called "API objects": They create a global struct like `global.libraryname`, and have all of their functions there, like `global.libraryname.func1`, `global.libraryname.func2`, etc. This is nicer for g3man mods, as you don't need to access the library's functions with `asset_get_index` this way.
+Library mods can provide what are called "API objects": They create a global struct like `global.libraryname`, and have all of their functions there, like `global.libraryname.func1`, `global.libraryname.func2`, etc. This is nicer for g3man mods, as you don't need to access the library's functions with `asset_get_index` this way. 
 
-Additionally, this object can be *versioned*: i.e, `global.libraryname_3` for the third iteration of the API.
+You could also provide other asset types through API objects (either by just having a struct variable that isn't a function, or through "getter" functions).
+
+Additionally, API objects can be *versioned*: i.e, `global.libraryname_3` for the third iteration of the API.
 If a library provides such API objects, then mods depending on an older version of the library can still work with newer versions, provided that the library still creates and maintains `global.libraryname_3`. This is actually just a convention though, and is not enforced, but it's a good idea to do so.
 
 What's so nice about this is that you can create a macro, like
