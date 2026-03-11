@@ -31,9 +31,17 @@ For example:
 ],
 ```
 This import entry contains the name of the desired API object (`"libraryname_3"`). 
-In case it is missing, it defines a "contingency". Right now the only supported contingency is `"suggest"`, which displays a message to the user, telling them to download some mod that provides the required API object, and giving them the link to it.
+In case it is missing, it defines a "contingency". Right now the only supported contingencies are `"suggest"` (which displays a message to the user, telling them to download some mod that provides the required API object, and giving them the link to it) and `"give_up"` (which just gives up)
 
 In the future we could potentially have a `"autoinstall"` contingency, for example.
+
+You can also define imports like this:
+```json
+"imports": [
+  "libraryname_3"
+],
+```
+Which will automatically give them the `"give_up"` contingency. I would only recommend this for the [g3man Game API](https://github.com/skirlez/g3man/wiki/g3man-Game-API), as that import cannot fail.
 
 ## Exports
 This is how you can tell other mods which API objects you provide.
