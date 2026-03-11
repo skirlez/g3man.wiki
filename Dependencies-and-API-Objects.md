@@ -57,7 +57,7 @@ Example:
 
 
 # Depending on a Specific Mod
-Sometimes, instead of depending on a mod for its functionality, you may actually want to depend on a mod because you specifically want its implementation. (For example, if you wanted to patch one of the mods' code files).
+Sometimes, instead of depending on a mod for its functionality, you may actually want to depend on a mod because you specifically want its implementation. (For example, if you want to patch one of the mod's code files).
 
 You can do so with the `depends` field from `mod.json`.
 
