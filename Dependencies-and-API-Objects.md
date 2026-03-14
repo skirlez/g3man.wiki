@@ -100,6 +100,22 @@ Example:
     }
 ],
 ```
+Here, the version requirements are equivalent to:
+```
+["~2.0.0", "~2.1.0"]
+```
+will match:
+```
+2.0.0
+2.0.65
+2.1.5
+```
+and will reject:
+```
+1.9.9
+2.2.1
+```
+
 
 ## The `breaks` field
 Works exactly like the `depends` field, but any mod that matches here will instead cause your mod *not* to run. You can use this with mods that you know are completely incompatible to avoid the headache for users.
