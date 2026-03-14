@@ -18,9 +18,9 @@ This import is special in the sense that g3man itself will include the code to c
 
 ### `disabled_mods`
 
-String array containing all mods disabled by the user. They are still in the profile folder, so still accessible to the game. Mods that interact with other mods can utilize this array to know which folders aren't disabled.
+String array containing all mods disabled by the user. They are still in the profile folder, so still accessible to the game. Mods that interact with other mods can utilize this array to know which folders belong to disabled mods.
 
 ### `profile_id`
 
-ID of the profile that is currently applied.
+String ID of the profile that is currently applied. This allows you to access the current profile folder without using the `g3man_applied_profile` symlink/junction, by going to `"g3man/(the current profile ID)`".
 
