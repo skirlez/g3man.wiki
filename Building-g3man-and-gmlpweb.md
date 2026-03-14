@@ -23,10 +23,22 @@ nix build
 1. Download and install [msys2](https://www.msys2.org/). 
 2. Open the MSYS2 MINGW64 shell
 3. Run `pacman -Syu && pacman -S mingw-w64-x86_64-libadwaita` to install libadwaita (and GTK4)
-4. Download .NET 10 SDK
-5. Clone the repository
-6. Run `dotnet build g3man` inside the repository folder
+4. Add `C:/msys64/mingw64/bin` to PATH (The environment variable).
+5. Download the .NET 10 SDK
+6. Clone the repository
+7. Run `dotnet build g3man` inside the repository folder
    If you changed your MSYS2 installation folder from the default of `C:\msys64`, provide the path to it using the `/p:MinGWFolder=(MSYS2 installation path)\mingw64"` parameter.
+
+You can also use the publishing script, which does not require adding `C:/msys64/mingw64/bin` to PATH:
+
+Do steps 1-3 as before. Then:
+
+4. Install Python (version at least >=3.10)
+5. Download the .NET 10 SDK
+6. Clone the repository
+7. Run `publish.py` inside `g3man/Publishing`
+   If you changed your MSYS2 installation folder from the default of `C:\msys64`, provide the path to it using the 
+   `MINGWROOT=(MSYS2 installation path)\mingw64"` environment variable.
 
 
 ## Building gmlpweb
