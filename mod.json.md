@@ -15,7 +15,7 @@ Human friendly mod name
 A [SemVer](https://en.wikipedia.org/wiki/Software_versioning#Semantic_versioning) field. <br>
 (You provide the version as `x.y.z`, where x, y, and z are integers.)
 
-### `target_patcher_version`
+### `target_g3man_version`
 The target g3man patcher version. This is just a number that goes up by one every time it updates.
 This field is used for backwards compatibility purposes.
 
@@ -33,16 +33,4 @@ Path to the mod's icon image
 
 ### `credits`
 A string array of people who have worked on the mod
-(Not used right now)
-
-### `page`
-A string URL for the mod's page
-(Not used right now)
-
-### `source`
-A string URL for the mod's source code
-(Not used right now)
-
-### `emails`
-A string array of emails belonging to the authors of the mod
 (Not used right now)
