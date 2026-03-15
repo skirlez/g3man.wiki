@@ -73,7 +73,7 @@ Create a new GameMaker project in that directory (name does not matter). Rename 
 
 ## Frida
 
-Frida is a Python script that can build your mod's GameMaker project, package it, and use g3man to apply it.
+Frida is a Python script that can build, package, and use g3man to apply your mod.
 
 The first thing you'll want to do is set it up. It already exists in both templates. You can do so by running `frida.py --createconfig` using Command Prompt/your terminal. Then, it will create `frida-project-config.jsonc` and `frida-user-config.jsonc`. You need to fill in all the fields in these files; there are comments there to help you.
 
