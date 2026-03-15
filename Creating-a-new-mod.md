@@ -66,63 +66,38 @@ In modern versions of GameMaker, you can open ProjectTool from Tools -> Project 
 
 You're on your own for converting it on versions that don't have ProjectTool. It asks you to give it a new folder, and it's kind of annoying. You can figure it out.
 
-It may be easier to just recreate the project entirely. Delete `g3man-mod.yyp`, `g3man-mod.resource_order`, `rooms`, `options`.
+It may be easier to just recreate the project entirely: Delete `g3man-mod.yyp`, `g3man-mod.resource_order`, `rooms`, `options`.
 Create a new GameMaker project in that directory (name does not matter). Rename the default room to `g3man_must_exist` so g3man knows to filter it. (A room is required to exist for the project to build)
 
 # Mod Structure and Frida
-
-## Structure
-For both types, there is a folder made for things specific to the mod.
-
-For Type C, this is the root (initial) directory (as your whole project is JUST a mod with no GM project) <br>
-For Type B, this is the `g3man` folder.
-
-From now on, I'll be writing this section for Type B. Just remember that when I refer to the `g3man` folder, for Type C it means the root (initial) directory.
-
-This folder has the following structure:
-- base
-    - mod
-         - mod.json
-    - profile.json
-- frida.py
-- .frida-config-template.ini
-
-Your **mod's definition** is in `base/mod/mod.json`.
-For the page documenting this file's variables, see its [page](https://github.com/skirlez/g3man/wiki/mod.json).
-
-Your **mod's profile definition** is in `base/profile.json`.
-As you will see, the packaging script packages your mod as a g3man profile. This file controls variables related to this profile.
-You should only care about this if you are distributing your mod as a g3man profile.
-
 
 ## Frida
 
 Frida is a Python script that can build your mod's GameMaker project, package it, and use g3man to apply it.
 
-The first thing you'll want to do is set it up. It already exists in both templates.
+The first thing you'll want to do is set it up. It already exists in both templates. You can do so by running `frida.py --createconfig` using Command Prompt/your terminal. Then, it will create `frida-project-config.jsonc` and `frida-user-config.jsonc`. You need to fill in all the fields in these files; there are comments there to help you.
 
-1. Copy `.frida-config-template.ini` and rename it to `frida-config.ini`.
-   (Alternatively, trying to run `frida.py` will do this for you)
-2. Open `frida-config.ini` for editing, and fill in the variables.
+Frida has a lot of things it can do, but here are the main two commands:
 
-You use Frida by running it from your terminal/command line:
+### `frida.py package`
+Builds the mod if necessary, and packages it as a g3man profile (the "out" folder).
+`out` copies everything from `base`, which should contain your mod's definition in `base/(mod ID)`. Frida will also copy there any dependencies you have declared in `frida-project-config.jsonc`.
 
-`python3 frida.py [ACTION]`
-
-Where action is one of the following:
-
-### build
-Builds the mod's GameMaker project, and places the output in the `g3man/igor` folder. All the variables needed for this script are marked, and you do not have to fill them for Type C.
-
-### package
-Builds the mod if necessary, and packages it as a g3man profile, with the output profile folder being in `out`.
-`out` copies everything from `base`, which should contain your mod's definition in `base/mod`, along with a `profile.json`,
-and any other mods that you want to be included in the final profile folder.
-
-### apply
+### `frida.py apply`
 Builds (if necessary) and packages the mod as a g3man profile, then launches g3man to apply it for you.
 
+## Frida Structure
 
+Every g3man mod using Frida will have a "Frida root", which is where `frida-project-config.jsonc` is.
+
+With just one mod, this folder should look like this:
+- base
+    - (mod's ID)
+         - mod.json
+- frida.py
+
+Your **mod's definition** is in `base/(mod's ID)/mod.json`.
+For the page documenting this file's variables, see its [page](https://github.com/skirlez/g3man/wiki/mod.json).
 
 # Where To Next
 
