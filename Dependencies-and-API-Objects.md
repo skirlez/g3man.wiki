@@ -1,7 +1,3 @@
-# NOTE
-This page is meant for g3man version 6, which is not yet out. These features are all being worked on.
-
-
 # API Objects
 Library mods can provide what are called "API objects": They create a global struct like `global.libraryname`, and provide assets through it, like `global.libraryname.func1`, `global.libraryname.func2`, `global.libraryname.some_sprite`, etc. This is nicer for g3man mods, as you don't need to access the library's functions with `asset_get_index` this way.
 
