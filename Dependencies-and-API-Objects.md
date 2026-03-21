@@ -114,7 +114,7 @@ and will reject:
 
 
 ## The `breaks` field
-Works exactly like the `depends` field, but any mod that matches here will instead cause your mod *not* to run. You can use this with mods that you know are completely incompatible to avoid the headache for users.
+Works exactly like the `depends` field, but *any* mod that matches here will instead cause mod application to *fail*. You can use this with mods that you know are completely incompatible to avoid the headache for users.
 
 ## The `suggests` field
 Works exactly like `depends` and `breaks`, except does nothing. You can fill in this field for dependencies that provide auxiliary functionality if present.
