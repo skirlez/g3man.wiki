@@ -7,7 +7,7 @@ g3man offers its own API objects. Mods can request that the g3man API be availab
 ]
 ```
 
-Right now the only available API object is `g3man_6`.
+Right now the only API object g3man provides is `g3man_6`.
 
 This import is special in the sense that g3man itself will include the code to create the API objects only if any mod imports it. It's also why I recommend declaring it as seen above, with no contingency, because it cannot fail.
 
