@@ -1,6 +1,6 @@
 Some mods, like Void Stranger Endless Void, can be run standalone (unmerged) or merged. It can do this because, as a level builder, the level editor code is completely separate from the rest of the game.
 
-It does need to know if the game is merged or not while running, for example, to prevent the player from actually *playing* any level, since the vanilla game code is obviously not actually present while running standalone.
+It does need to know if the game is merged or not while running, for example, to prevent the player from actually *playing* any level, since the vanilla game code is not present while running standalone.
 
 A solution to this is to check for the asset index of any object from the vanilla game:
 ```gml
