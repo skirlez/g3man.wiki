@@ -2,11 +2,12 @@
 
 In order to add new objects/sprites/audio/code into the game, simply make them in your mod's GameMaker project.
 
-Frida will build your project for you and place the output datafile (the file containing the compiled code/objects/sprites/audio from your project) as `out/MOD_ID/mod_data.win`. 
+If you:
+1. Compile your mod's project
+2. Copy the datafile (data.win) out of the ZIP and place it in your mod's folder
+3. Set `mod.json`'s `datafile_path` variable to `data.win`
 
-So, if you set `mod.json`'s `datafile_path` variable to `"mod_data.win"` (set by default in the template),
-g3man will find that datafile, and take each of those code/object/sprite/audio entries and directly append them into the game.
-
+Then on mod application, g3man will find that datafile, and take each of those code/object/sprite/audio entries and directly append them into the game.
 
 For example:
 
@@ -14,17 +15,10 @@ In this project I have added an object, a room, and a sprite:
 
 <img alt="image" src="https://github.com/user-attachments/assets/949c378e-3549-4935-8d30-9c0ccfe53c3a" />
 
+Frida essentially streamlines the process described above, simplifying it down to running `frida.py apply`.
+Note that with Frida the data.win file produced is usually renamed to "mod_data.win", but this is configurable in Frida's project config.
 
-When applying the mod, frida:
-- Builds this project
-- Places the output in out/MOD_ID/mod_data.win
-- Calls g3man
-
-g3man then:
-- Reads mod.json's `datafile_path`, reads `mod_data.win`
-- Takes every asset from that datafile and places it in the game
-
-The result:
+So, after running `frida.py apply`:
 
 <img alt="image" src="https://github.com/user-attachments/assets/51136ac9-7bd9-41e6-80c3-799595a36ff3" />
 
