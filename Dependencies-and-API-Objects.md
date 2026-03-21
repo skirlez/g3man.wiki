@@ -59,7 +59,7 @@ Sometimes, instead of depending on a mod for its functionality, you may actually
 You can do so with the `depends` field from `mod.json`.
 
 ## The `depends` field
-You can declare dependencies in g3man, so that your mod will not run unless all required dependencies, using the "depends" array in `mod.json`.
+You can declare dependencies in g3man, so that your mod will prevent patching unless all required dependencies are present, using the `depends` array in `mod.json`.
 
 Each element of the array is an object with 3 fields:
 ### `mod_id` 
