@@ -1,5 +1,5 @@
 # API Objects
-Library mods can provide what are called "API objects": They create a global struct like `global.libraryname`, and provide assets through it, like `global.libraryname.func1`, `global.libraryname.func2`, `global.libraryname.some_sprite`, etc. This is nicer for g3man mods, as you don't need to access the library's functions with `asset_get_index` this way.
+Mods can provide what are called "API objects": They create a global struct like `global.libraryname`, and provide assets through it, like `global.libraryname.func1`, `global.libraryname.func2`, `global.libraryname.some_sprite`, etc. This is nicer for g3man mods, as you don't need to access the library's functions with `asset_get_index` this way.
 
 Additionally, API objects can be *versioned*: i.e, `global.libraryname_3` for the third iteration of the API, or `global.libraryname_5_1_2` if you enjoy SemVer.
 
