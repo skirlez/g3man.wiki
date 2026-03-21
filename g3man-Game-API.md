@@ -1,6 +1,3 @@
-## NOTE
-This page is meant for g3man version 6, which is not yet out.
-
 # g3man Game API
 g3man offers its own API objects. Mods can request that the g3man API be available by [importing](https://github.com/skirlez/g3man/wiki/Dependencies-and-API-Objects) it:
 
