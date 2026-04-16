@@ -31,7 +31,7 @@ nix build
 5. Download the .NET 10 SDK
 6. Clone the repository
 7. Run `dotnet build g3man` inside the repository folder from the MINGW64 shell.
-   If you don't have access
+   If you don't have access to `dotnet`, you may have to provide the full path to the `dotnet` executable.
 
 You can also use the publishing script, which does not require adding `C:/msys64/mingw64/bin` to PATH, and instead copies all of the libraries to the executable folder.
 
