@@ -4,18 +4,27 @@ g3man fully supports mods having their own included files. It does so by doing n
 Frida, when packaging, just copies them based on a path set in the project config (`gamemaker_included_files_export_path`).
 
 So, to access those files in-game, you need to know where your mod folder is. Generally, g3man places your mod folder at
-(game folder)/g3man/(applied profile ID)/(your mod's ID).
+`(game folder)/g3man/(applied profile ID)/(your mod's ID).`
 
-g3man creates a Symlink/Junction called `g3man_applied_profile` that leads directly to the applied profile, so all you really have to do
-is read from `g3man_applied_profile/(your mod ID)`.
+Since you cannot know what the user's profile ID will be ahead of time, you must use the [g3man Game API](https://github.com/skirlez/g3man/wiki/g3man-Game-API) to know where the folder is located. Specifically, you can use `g3man.profile_path` to get the folder where your mod's folder will be.
 
-You can also utilize the [g3man Game API](https://github.com/skirlez/g3man/wiki/g3man-Game-API) to know what the currently applied profile ID is.
+Example (getting the path to your own `mod.json` file)
+
+```gml
+// assuming you have a macro like:
+#macro g3man global.g3man_7 
+
+var path = $"{g3man.profile_path}/my_mod_id/mod.json"
+```
 
 If your mod can be run either standalone or merged, [you can add a check for whether or not you are running in a merged or standalone context](https://github.com/skirlez/g3man/wiki/Checking-if-the-mod-is-merged-at-runtime), and do something like:
 
 ```gml
+// assuming you have a macro like:
+#macro g3man global.g3man_7 
+
 if (global.is_merged) {
-    global.g3man_prepend = "g3man_applied_profile/mod_id"
+    global.g3man_prepend = g3man.profile_path + "/" + (your mod ID here)
 }
 else
     global.g3man_prepend = ""
