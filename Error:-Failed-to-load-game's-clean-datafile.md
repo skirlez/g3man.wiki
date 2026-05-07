@@ -3,9 +3,10 @@ This page will show information regarding the error in its title.
 ## WHAT IS A DATAFILE
 This page will say "the game's datafile" a lot. It is used to mean
 - data.win on Windows/Wine/Proton
-- game.unx on Linux/Mac(?)
+- game.unx on Linux
+- game.ios on Mac
 - game.droid on Android
-- game.ios on iOS
+
 
 I'll also be adding "(the data.win)" when referring to the datafile, because most of you are probably unfortunately on Windows, or using Wine/Proton.
 
