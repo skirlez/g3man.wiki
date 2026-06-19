@@ -2,7 +2,7 @@
 
 ## Through g3man
 
-You can run `frida.py publish` to create a ZIP of the `out` folder automatically.
+You can run `frida.py publish` to create a ZIP file for your mod automatically.
 
 After sending the ZIP to others, they can then import your mod from that ZIP using the g3man UI.
 
