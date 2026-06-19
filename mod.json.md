@@ -25,12 +25,12 @@ This field is used for backwards compatibility purposes.
 
 ### `description`
 The mod's description
-(Not used right now)
+
+### `credits`
+A string array of people who have worked on the mod
 
 ### `icon_path`
 Path to the mod's icon image
 (Not used right now)
 
-### `credits`
-A string array of people who have worked on the mod
-(Not used right now)
+
