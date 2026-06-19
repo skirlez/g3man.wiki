@@ -42,6 +42,9 @@ An array of blocks like so:
 
 `path` is either a single patch file, or a folder if you want to run every patch inside that folder.
 
+## `xdelta_patches`
+See this page: https://github.com/skirlez/g3man/wiki/Utilizing-Xdelta-patches
+
 ## `imports` and `exports`
 See the corresponding sections, [Imports](https://github.com/skirlez/g3man/wiki/Dependencies-and-API-Objects#imports) and [Exports](https://github.com/skirlez/g3man/wiki/Dependencies-and-API-Objects#exports).
 
