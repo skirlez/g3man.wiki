@@ -7,7 +7,7 @@ There's unfortunately no way to just download a folder, so you must download or 
 You can do this by clicking these buttons:
 
 
-<img width="1263" height="390" alt="image" src="https://github.com/user-attachments/assets/2d5c9c23-982c-4578-968d-cc1388f78ba8" />
+<img alt="image" src="https://github.com/user-attachments/assets/2d5c9c23-982c-4578-968d-cc1388f78ba8" />
 
 
 
