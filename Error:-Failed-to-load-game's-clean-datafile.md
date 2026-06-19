@@ -35,8 +35,8 @@ The error means that g3man has failed to load this file. It cannot apply mods to
 
 - On Steam, you can instead right-click the game, go to Properties -> Installed Files -> Verify integrity of game files, which will restore the datafile for you.
 
-2. Copy the datafile (the data.win) and replace `g3man/clean_data.win` with it.
-3. Restart g3man
+2. In g3man, press "Manage" on the game, and select the button labelled `"(2) Copy data.win -> g3man/clean_data.win"`
+
 
 ## Downgrading the clean data.win
 
