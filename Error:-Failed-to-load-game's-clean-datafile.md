@@ -40,7 +40,8 @@ The error means that g3man has failed to load this file. It cannot apply mods to
 
 ## Downgrading the clean data.win
 
-Luckily for you, g3man should have saved a backup file in `g3man/BACKUP_clean_data.win`. Simply copy this file, replacing `g3man/clean_data.win` with it.
+Luckily for you, g3man should have saved a backup file in `g3man/BACKUP_clean_data.win`.
+You can restore the backup by pressing "Manage" on a game in g3man, and pressing the button labelled "(3) Restore last backup of clean datafile"
 
 If this backup does not exist, your only option is to download an older version of the game, copying its datafile (the data.win),
 and replacing `g3man/clean_data.win` with it.
