@@ -8,7 +8,7 @@ There are three types of g3man mods:
 This type of mod only patches existing game code, or modifies the game using other libraries.
 Its folder structure is at minimum a single `mod.json` file.
 
-Examples: [Nubby's Forgery Example Mod](https://github.com/Skirlez/nubbys-forgery-example-mod)
+Examples: [Nubby's Forgery Example Mod](https://github.com/skirlez/g3man-examples/tree/main/nubbys-forgery-example-mod)
 
 ### Type B
 This type of mod can patch existing code and define new data as well.
@@ -19,9 +19,6 @@ You define new objects/sprites/code by creating them in the GameMaker project. g
 Examples: [Nubby's Forgery](https://github.com/Skirlez/nubbys-forgery), [Void Stranger Endless Void](https://github.com/skirlez/void-stranger-endless-void/)
 
 In Endless Void's case, there's a special UndertaleModTool script used (`g3man/copy-game-assets.csx`) that copies specific Void Stranger sprites and audio into the mod's project directory. This is to enable you to run (some parts of) the mod from within the IDE, un-merged from the game, which has a lot of benefits (like being able to use the debugger, for example)
-
-### Type A
-Doesn't exist yet. In the future it may.
 
 ## If You're Unsure
 I would recommend just making a Type B mod. There's not any downside other than your project having an empty GameMaker project if you decide not to add anything to it.
