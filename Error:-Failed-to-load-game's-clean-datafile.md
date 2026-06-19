@@ -35,13 +35,13 @@ The error means that g3man has failed to load this file. It cannot apply mods to
 
 - On Steam, you can instead right-click the game, go to Properties -> Installed Files -> Verify integrity of game files, which will restore the datafile for you.
 
-2. In g3man, press "Manage" on the game, and select the button labelled `"(2) Copy data.win -> g3man/clean_data.win"`
+2. In g3man, press "Manage" on the game, and select the button labelled: <br> `"(2) Copy data.win -> g3man/clean_data.win"`
 
 
 ## Downgrading the clean data.win
 
 Luckily for you, g3man should have saved a backup file in `g3man/BACKUP_clean_data.win`.
-You can restore the backup by pressing "Manage" on a game in g3man, and pressing the button labelled `"(3) Restore last backup of clean datafile"`
+You can restore the backup by pressing "Manage" on a game in g3man, and pressing the button labelled: <br> `"(3) Restore last backup of clean datafile"`
 
 If this backup does not exist, your only option is to download an older version of the game, copying its datafile (the data.win),
 and replacing `g3man/clean_data.win` with it.
