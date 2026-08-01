@@ -10,6 +10,7 @@
     - [mod.json](https://github.com/skirlez/g3man/wiki/mod.json)
     - [Code Entrypoint](https://github.com/skirlez/g3man/wiki/Code-Entrypoint)
     - [Included Files, g3man, and You](https://github.com/skirlez/g3man/wiki/Included-Files,-g3man-and-You)
+    - [Audio groups and g3man](https://github.com/skirlez/g3man/wiki/Audio-Groups-and-g3man)
     - [Checking if the mod is merged at runtime](https://github.com/skirlez/g3man/wiki/Checking-if-the-mod-is-merged-at-runtime)
     - [Utilizing Xdelta patches](https://github.com/skirlez/g3man/wiki/Utilizing-Xdelta-patches)
     - [Distributing your mod](https://github.com/skirlez/g3man/wiki/Distributing-your-mod)
