@@ -1,7 +1,7 @@
 ## Included Files
 g3man fully supports mods having their own included files. It does so by doing nothing.
 
-Frida, when packaging, just copies them based on a path set in the project config (`gamemaker_included_files_export_path`).
+Frida, when packaging, just copies them based on a path set in the project config (`build.options.included_files_export_path`).
 
 So, to access those files in-game, you need to know where your mod folder is. Generally, g3man places your mod folder at
 `(game folder)/g3man/(applied profile ID)/(your mod's ID).`
