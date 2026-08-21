@@ -23,7 +23,7 @@ g3man does *not* modify the original files when it applies these patches. Instea
 
 So in order to make the game read from it, you must make a patch to change the path the game reads from.
 
-You can get the appropriate live folder `g3man/live/(profile ID)` using the [g3man Game API](https://github.com/skirlez/g3man/wiki/g3man-built-in-APIs),
+You can get the appropriate live folder `g3man/live/(profile ID)` using the [g3man Game API](https://github.com/skirlez/g3man/wiki/g3man-built%E2%80%90in-APIs),
 and by reading `g3man.live_path`.
 
 So, in a patch for example, you'd want to change the path to something like:
