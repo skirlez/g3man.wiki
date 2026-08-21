@@ -1,7 +1,7 @@
 # NOTE
 `assets_1` and `vanilla_assets_1` are available in g3man 10 (not out yet)
 
-# g3man Game API
+# Built-in API objects
 g3man offers its own API objects. Mods can request that any of these APIs be available by [importing](https://github.com/skirlez/g3man/wiki/Dependencies-and-API-Objects) them:
 
 ```json
