@@ -64,8 +64,28 @@ The mod's description
 ## `credits`
 A string array of people who have worked on the mod
 
-## `icon_path`
-Path to the mod's icon image
-(Not used right now)
+## `namespacing`
 
+You can exclude certain functions from being namespaced using this field. For example:
+```json
+"namespacing": {
+    "type": "exclude",
+    "list": ["foo", "bar"]
+}
+```
+This will exclude functions/scripts `foo` and `bar` from being automatically namespaced.
 
+```json
+"namespacing": {
+    "type": "exclude_prefix",
+    "list": ["ab", "cd"]
+}
+```
+This will exclude functions/scripts that have any of the prefixes in the list from being automatically namespaced.
+
+If you really need to, you can also disable namespacing like so:
+```json
+"namespacing": {
+    "type": "none",
+}
+```
