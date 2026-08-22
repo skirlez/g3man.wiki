@@ -36,27 +36,27 @@ You can use this to get to your mod folder, as it will be in `(profile_path)/(yo
 The path, relative to the game folder, of where the applied profile's "live" folder is.
 
 ## Asset APIs
-There are two asset-related API objects, `assets_1` and `vanilla_assets_1`.
+There are two asset-related API objects, `assets_1b` and `vanilla_assets_1b`.
 
 ### Vanilla Assets API
-`vanilla_assets_1` is simple: Its members are simply the game's vanilla assets.
+`vanilla_assets_1b` is simple: Its members are simply the game's vanilla assets.
 
 Assuming `spr_a` and `obj_b` are assets in the vanilla game, you can run code like the following:
 ```js
-#macro vanilla global.vanilla_assets_1
+#macro vanilla global.vanilla_assets_1b
 
 var sprite = vanilla.spr_a
 var obj = vanilla.obj_b
 ```
 
 ### Assets API
-`assets_1` is similar to `vanilla_assets_1`, but is made for mod assets.
+`assets_1b` is similar to `vanilla_assets_1b`, but is made for mod assets.
 
 Suppose you had mods with IDs `foo` and `bar`. `foo` has a sprite `spr_a` defined, and `bar` has an object `obj_b` defined.
 
-Then `assets_1` would look like this:
+Then `assets_1b` would look like this:
 ```js
-global.assets_1 = {
+global.assets_1b = {
   foo : { 
     spr_a : ...
   },
@@ -68,7 +68,7 @@ global.assets_1 = {
 
 Ideal usage, assuming we're writing code for mod `foo`, would be:
 ```js
-#macro assets global.assets_1.foo
+#macro assets global.assets_1b.foo
 
 var sprite = assets.spr_a
 ```
