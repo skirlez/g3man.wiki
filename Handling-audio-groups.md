@@ -1,6 +1,6 @@
 ## Audio groups in g3man projects
 
-Starting from g3man 10, any audio group you make in your GameMaker project will have its entry added into the game's datafile, and the appropriate `audiogroup[x].dat` will be copied to the game folder (and renamed) when your mod is applied (if needed).
+Any audio group you make in your GameMaker project will have its entry added into the game's datafile, and the appropriate `audiogroup[x].dat` will be linked/copied to the game folder (and renamed) when your mod is applied (if needed).
 
 ## Adding Audio to vanilla Audio groups
 
