@@ -1,5 +1,3 @@
-# NOTE
-`assets_1` and `vanilla_assets_1` are available in g3man 10 (not out yet)
 
 # Built-in API objects
 g3man offers its own API objects. Mods can request that any of these APIs be available by [importing](https://github.com/skirlez/g3man/wiki/Dependencies-and-API-Objects) them:
@@ -73,5 +71,8 @@ Ideal usage, assuming we're writing code for mod `foo`, would be:
 var sprite = assets.spr_a
 ```
 
+# NOTE
+`assets_1b` and `vanilla_assets_1b` are both "beta". There is no guarantee they will be available permanently, or available permanently in the same way.
+However, don't be discouraged to adopt them: Any changes will almost certainly require little changes on your end. 
 
 
