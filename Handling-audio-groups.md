@@ -8,6 +8,8 @@ A lot of GameMaker games tend to manage Music/SFX volume management by splitting
 
 Starting from g3man 10, you can create a "fake" audio group by calling it the same name as the vanilla audio group. This will signal to g3man that it should copy all sounds under this group to the appropriate `audiogroup[x].dat` file when your mod is applied.
 
+Note: `asset_get_index` does not work for audio groups. The easiest way to obtain audio group indices is through the [Assets API](https://github.com/skirlez/g3man/wiki/g3man-built%E2%80%90in-APIs#assets-api).
+
 ## Caveat
 
 However, you may want to have your mod only modify the game's datafile - if, for example, you want to make Xdelta patching your mod as convenient as possible (by only requiring the user to patch one file). 
