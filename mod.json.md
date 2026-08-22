@@ -75,13 +75,14 @@ You can exclude certain functions from being namespaced using this field. For ex
 ```
 This will exclude functions/scripts `foo` and `bar` from being automatically namespaced.
 
+For prefixes:
 ```json
 "namespacing": {
     "type": "exclude_prefix",
     "list": ["ab", "cd"]
 }
 ```
-This will exclude functions/scripts that have any of the prefixes in the list from being automatically namespaced.
+This will exclude functions/scripts that have any of the prefixes in the list from being automatically namespaced, e.g. `"ab_foo"`, `"cd_bar"` will not be namespaced.
 
 If you really need to, you can also disable namespacing like so:
 ```json
