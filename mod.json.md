@@ -82,7 +82,7 @@ For prefixes:
     "list": ["ab", "cd"]
 }
 ```
-This will exclude functions/scripts that have any of the prefixes in the list from being automatically namespaced, e.g. `"ab_foo"`, `"cd_bar"` will not be namespaced.
+This will exclude functions/scripts that have any of the prefixes in the list from being automatically namespaced, e.g. `ab_foo`, `cd_bar` will not be namespaced.
 
 If you really need to, you can also disable namespacing like so:
 ```json
