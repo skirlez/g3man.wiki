@@ -5,8 +5,8 @@ g3man offers its own API objects. Mods can request that any of these APIs be ava
 ```json
 "imports" : [
   "g3man_7",
-  "assets_1",
-  "vanilla_assets_1"
+  "assets_1b",
+  "vanilla_assets_1b"
 ]
 ```
 
